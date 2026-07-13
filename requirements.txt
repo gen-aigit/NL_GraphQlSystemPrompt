@@ -1,0 +1,7 @@
+uvicorn
+fastapi
+pydantic
+python-dotenv
+openai
+pandas
+openpyxl 
